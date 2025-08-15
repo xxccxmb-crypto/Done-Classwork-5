@@ -1,0 +1,209 @@
+*{ 
+    font-family: "Libertinus Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #7AC472;
+}
+
+
+.hero{
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: center;
+margin: 50px;
+
+}
+
+.hero img {
+    width: 50%;
+    border-radius: 20px;
+    
+}
+.hero-left{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+margin: 20px;
+}
+.hero-text {
+    display: flex;
+    justify-content: space-around;
+}
+
+.hero-text h2{
+
+margin: 10px;
+
+}
+
+button{
+    background-color: green;
+    border: none;
+    border-radius: 20px;
+    width: 200px;
+    height: 30px;
+    color: black;
+transition: all 0.3s ease-in-out;
+margin-top: 10%;
+font-size: x-large;
+}
+button:hover{
+    background-color: rgb(2, 106, 2);
+    border: none;
+    transform: scale(1.05);
+}
+body {
+    background-color:#222831;
+}
+.card-container{
+    display: flex;
+    justify-content:center ;
+    flex-wrap: wrap;
+    margin-top: 100px;
+}
+.card img{
+width: 100%;
+height: 200px;
+object-fit: cover;
+}
+.card{
+    width: 325px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgb(0, 0, 0,0.2);
+    margin: 20px;
+    transition: all 0.3s ease;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card-content h3{
+font-size: 28px;
+margin-bottom: 8px;
+padding-left: 5px;
+}
+.card-content p{
+    color: #4b4b4b;
+    font-size: 15px;
+    line-height: 1.3;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+.card-container .btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #2f4f2f;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+    transition: all 0.2s ease;
+}
+.card-container .btn:hover{
+    background-color: #1d331d;
+    transform: scale(1.05);
+}
+
+@media (max-width: 1500px) {
+    .hero{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        margin: 50px;
+        
+        }
+        
+        .hero img {
+            width: 50%;
+            border-radius: 20px;
+            
+        }
+        .hero-left{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin: 20px;
+        }
+        .hero-text {
+            display: flex;
+            justify-content: space-around;
+        }
+        
+        .hero-text h2{
+        
+        margin: 10px;
+        
+        }
+        
+        button{
+            background-color: green;
+            border: none;
+            border-radius: 20px;
+            width: 200px;
+            height: 30px;
+            color: black;
+        transition: all 0.3s ease-in-out;
+        margin-top: 10%;
+        font-size: x-large;
+        }
+        button:hover{
+            background-color: rgb(2, 106, 2);
+            border: none;
+            transform: scale(1.05);
+        }
+        .card-container{
+            display: flex;
+            justify-content:center ;
+            flex-wrap: wrap;
+            margin-top: 100px;
+        }
+        .card img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        }
+        .card{
+            width: 325px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0px 2px 4px rgb(0, 0, 0,0.2);
+            margin: 20px;
+            transition: all 0.3s ease;
+        }
+        .card:hover{
+            transform: scale(1.05);
+        }
+        .card-content h3{
+        font-size: 28px;
+        margin-bottom: 8px;
+        padding-left: 5px;
+        }
+        .card-content p{
+            color: #4b4b4b;
+            font-size: 15px;
+            line-height: 1.3;
+            padding-left: 8px;
+            padding-right: 8px;
+        }
+        .card-container .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: #2f4f2f;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 16px;
+            transition: all 0.2s ease;
+        }
+        .card-container .btn:hover{
+            background-color: #1d331d;
+            transform: scale(1.05);
+        }
+
+}
+
+
